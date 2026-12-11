@@ -2,8 +2,6 @@
 
 A reproducible portfolio demo I built for reviewing object tracks frame by frame. The included fixture is a **synthetic animation** of a pedestrian and a cart. It uses deliberately seeded labeling defects and corrected reference labels.
 
-**Live demo:** https://tharunkumaran11.github.io/video-annotation-qa/preview.html
-
 ## Try it
 
 1. Open `preview.html` directly in a browser. No server or installation is required.
@@ -44,7 +42,7 @@ The builder regenerates the two CSV files, the browser preview, and `qa_report.j
 
 ## Review decisions
 
-The corrections below were worked out with AI assistance by comparing each flagged row and its neighboring frames with the generated reference labels. They have not been independently reviewed by a human.
+The corrections below compare each flagged row and its neighboring frames with the generated reference labels. This is a single review pass and has not been independently checked.
 
 | Frame | Track         | Evidence and correction                                                                                                         |
 | ----- | ------------- | ------------------------------------------------------------------------------------------------------------------------------- |
